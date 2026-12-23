@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo List Storage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Todo App</h1>
+    <form id="todo-form" class="todo-form">
+      <input id="todo-input" type="text" placeholder="Add your new todo..." required />
+      <button type="submit">Add</button>
+    </form>
+    <ul id="todo-list" class="todo-list"></ul>
+    <div class="todo-footer">
+      <span id="todo-count" class="todo-count">You have 0 pending tasks.</span>
+      <button id="clear-all-btn" type="button">Clear All</button>
+    </div>
+  </main>
+  
+  <script src="./script.js"></script>
+</body>
+</html>

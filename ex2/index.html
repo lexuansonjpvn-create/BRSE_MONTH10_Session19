@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quản lý đầu việc</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Task Management</h1>
+
+    <form id="task-form" class="task-form">
+      <input id="content-input" type="text" placeholder="Nội dung đầu việc..." required />
+      <input id="due-date-input" type="date" required />
+      <select id="status-input">
+        <option value="Pending">Pending</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Completed">Completed</option>
+      </select>
+      <input id="assigned-input" type="text" placeholder="Người phụ trách..." required />
+      <button id="submit-btn" type="submit">Thêm</button>
+      <button id="cancel-btn" type="button" hidden>Hủy</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Content</th>
+          <th>Due Date</th>
+          <th>Status</th>
+          <th>Assigned To</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="task-tbody"></tbody>
+    </table>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
